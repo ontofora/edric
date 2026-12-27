@@ -1,0 +1,11 @@
+# Written by Copier: change an answer with `copier update`, never here.
+_commit: v0.2.0
+_src_path: https://github.com/ontofora/template.git
+description: One RML engine in Rust to turn data of any format into RDF
+kind: monorepo
+languages:
+- py
+- ts
+- rs
+name: edric
+publish: []
